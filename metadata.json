@@ -1,0 +1,10 @@
+{
+  "name": "Remix Qibla \u0026 the Sphere",
+  "description": "An interactive presentation studio exploring how spherical trigonometry solves the Qibla direction, with laser annotations, floating bubble navigation, 3D globe explorer, live polls, voice-reactive visuals, and mobile remote control.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
